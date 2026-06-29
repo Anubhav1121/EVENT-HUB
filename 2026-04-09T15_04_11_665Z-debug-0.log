@@ -1,0 +1,552 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\DELL\OneDrive\Desktop\Event\college event\.npmrc
+5 silly config load:file:C:\Users\DELL\.npmrc
+6 silly config load:file:C:\Users\DELL\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\DELL\OneDrive\Desktop\Event\college event\.npm-cache\_logs\2026-04-09T15_04_11_665Z-
+10 verbose logfile C:\Users\DELL\OneDrive\Desktop\Event\college event\.npm-cache\_logs\2026-04-09T15_04_11_665Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest dotenv@^16.4.5
+15 silly packumentCache full:https://registry.npmjs.org/dotenv cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json missing from lockfile: node_modules/ansi-regex
+17 http fetch GET 200 https://registry.npmjs.org/npm 560ms
+18 http fetch GET 200 https://registry.npmjs.org/dotenv 487ms (cache miss)
+19 silly packumentCache full:https://registry.npmjs.org/dotenv set size:undefined disposed:false
+20 silly placeDep ROOT dotenv@16.6.1 OK for: college-event@1.0.0 want: ^16.4.5
+21 silly reify mark retired [
+21 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\ansi-regex'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\ansi-styles'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\asynckit'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\axios'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\base64-js'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\bcryptjs',
+26 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\bcrypt',
+26 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\bcrypt.cmd',
+26 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\bcrypt.ps1'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\brotli'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\buffer-equal-constant-time'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\camelcase'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\cliui'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\clone'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\color-convert'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\color-name'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\combined-stream'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\decamelize'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\delayed-stream'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\dfa'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\dijkstrajs'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\dotenv'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\ecdsa-sig-formatter'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\emoji-regex'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\es-set-tostringtag'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\fast-deep-equal'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\express-validator'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\find-up'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\follow-redirects'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\fontkit'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\get-caller-file'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\form-data'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\has-tostringtag'
+50 silly reify ]
+51 silly reify mark retired [
+51 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\is-fullwidth-code-point'
+51 silly reify ]
+52 silly reify mark retired [
+52 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\js-md5'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\jsonwebtoken'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\jwa'
+54 silly reify ]
+55 silly reify mark retired [
+55 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\jws'
+55 silly reify ]
+56 silly reify mark retired [
+56 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\locate-path'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\linebreak'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.includes'
+59 silly reify ]
+60 silly reify mark retired [
+60 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isboolean'
+60 silly reify ]
+61 silly reify mark retired [
+61 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isinteger'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isnumber'
+62 silly reify ]
+63 silly reify mark retired [
+63 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isplainobject'
+63 silly reify ]
+64 silly reify mark retired [
+64 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isstring'
+64 silly reify ]
+65 silly reify mark retired [
+65 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.once'
+65 silly reify ]
+66 silly reify mark retired [
+66 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\nodemailer'
+66 silly reify ]
+67 silly reify mark retired [
+67 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\p-limit'
+67 silly reify ]
+68 silly reify mark retired [
+68 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\p-try'
+68 silly reify ]
+69 silly reify mark retired [
+69 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\pako'
+69 silly reify ]
+70 silly reify mark retired [
+70 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\p-locate'
+70 silly reify ]
+71 silly reify mark retired [
+71 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\pdfkit'
+71 silly reify ]
+72 silly reify mark retired [
+72 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\png-js'
+72 silly reify ]
+73 silly reify mark retired [
+73 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\pngjs'
+73 silly reify ]
+74 silly reify mark retired [
+74 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\path-exists'
+74 silly reify ]
+75 silly reify mark retired [
+75 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\proxy-from-env'
+75 silly reify ]
+76 silly reify mark retired [
+76 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\qrcode',
+76 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\qrcode',
+76 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\qrcode.cmd',
+76 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\qrcode.ps1'
+76 silly reify ]
+77 silly reify mark retired [
+77 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\razorpay'
+77 silly reify ]
+78 silly reify mark retired [
+78 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\require-directory'
+78 silly reify ]
+79 silly reify mark retired [
+79 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\require-main-filename'
+79 silly reify ]
+80 silly reify mark retired [
+80 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\restructure'
+80 silly reify ]
+81 silly reify mark retired [
+81 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\safe-buffer'
+81 silly reify ]
+82 silly reify mark retired [
+82 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\semver',
+82 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\semver',
+82 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\semver.cmd',
+82 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\semver.ps1'
+82 silly reify ]
+83 silly reify mark retired [
+83 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\set-blocking'
+83 silly reify ]
+84 silly reify mark retired [
+84 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\string-width'
+84 silly reify ]
+85 silly reify mark retired [
+85 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\strip-ansi'
+85 silly reify ]
+86 silly reify mark retired [
+86 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\tiny-inflate'
+86 silly reify ]
+87 silly reify mark retired [
+87 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\tslib'
+87 silly reify ]
+88 silly reify mark retired [
+88 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\unicode-properties'
+88 silly reify ]
+89 silly reify mark retired [
+89 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\unicode-trie'
+89 silly reify ]
+90 silly reify mark retired [
+90 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\uuid',
+90 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\uuid',
+90 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\uuid.cmd',
+90 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\uuid.ps1'
+90 silly reify ]
+91 silly reify mark retired [
+91 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\validator'
+91 silly reify ]
+92 silly reify mark retired [
+92 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\which-module'
+92 silly reify ]
+93 silly reify mark retired [
+93 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\wrap-ansi'
+93 silly reify ]
+94 silly reify mark retired [
+94 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\y18n'
+94 silly reify ]
+95 silly reify mark retired [
+95 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\yargs'
+95 silly reify ]
+96 silly reify mark retired [
+96 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\yargs-parser'
+96 silly reify ]
+97 silly reify mark retired [
+97 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@swc\\helpers'
+97 silly reify ]
+98 silly reify mark retired [
+98 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@noble\\hashes'
+98 silly reify ]
+99 silly reify mark retired [
+99 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@noble\\ciphers'
+99 silly reify ]
+100 silly reify moves {
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\ansi-regex': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.ansi-regex-ri1zXYxX',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\ansi-styles': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.ansi-styles-emmKSi0B',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\asynckit': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.asynckit-gKXBWYOo',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\axios': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.axios-prGe01s2',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\base64-js': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.base64-js-IWqcOKau',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\bcryptjs': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bcryptjs-7Wx6l89J',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\bcrypt': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.bcrypt-ry4o49qe',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\bcrypt.cmd': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.bcrypt.cmd-GBhK94WC',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\bcrypt.ps1': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.bcrypt.ps1-U2qXrDr7',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\brotli': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.brotli-lEpcC7j0',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\buffer-equal-constant-time': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.buffer-equal-constant-time-NC7AJztY',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\camelcase': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.camelcase-nkEnpTRY',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\cliui': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.cliui-Wbxo4f5l',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\clone': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.clone-3dKgxIEK',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\color-convert': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.color-convert-FuG8fucK',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\color-name': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.color-name-XkDhpstx',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\combined-stream': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.combined-stream-T6RTt8Qu',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\decamelize': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.decamelize-1DYqHyTT',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\delayed-stream': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.delayed-stream-mb8eWT2r',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\dfa': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.dfa-HVDmBeZH',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\dijkstrajs': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.dijkstrajs-bQ3Usg7r',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\dotenv': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.dotenv-JH1QN0LR',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\ecdsa-sig-formatter': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.ecdsa-sig-formatter-1EWQtqjp',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\emoji-regex': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.emoji-regex-759qqQGe',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\es-set-tostringtag': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.es-set-tostringtag-M1AVnIqR',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\fast-deep-equal': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.fast-deep-equal-4luWPsp3',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\express-validator': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.express-validator-MPLeYDlm',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\find-up': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.find-up-K3uVuugt',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\follow-redirects': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.follow-redirects-MQmdcYZm',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\fontkit': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.fontkit-44Byl5UA',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\get-caller-file': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.get-caller-file-lE1eRZv1',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\form-data': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.form-data-6Kqzmcvu',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\has-tostringtag': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.has-tostringtag-Q8tGB1fc',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\is-fullwidth-code-point': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.is-fullwidth-code-point-ro7OcCgg',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\js-md5': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.js-md5-d9WrYKhT',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\jsonwebtoken': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.jsonwebtoken-iE1rSpU9',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\jwa': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.jwa-GfdVb31A',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\jws': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.jws-OhRbOPzM',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\locate-path': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.locate-path-cNhQtzLO',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\linebreak': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.linebreak-X03mSJU0',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash-oaRgVxvf',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.includes': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash.includes-Wadpegta',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isboolean': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash.isboolean-kasubdyP',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isinteger': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash.isinteger-jG02JG7C',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isnumber': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash.isnumber-X2UAVXNY',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isplainobject': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash.isplainobject-gL01tfUh',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.isstring': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash.isstring-wplKSFwa',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\lodash.once': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.lodash.once-URFqoylj',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\nodemailer': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.nodemailer-gucoYEOB',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\p-limit': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.p-limit-7CDgQy8x',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\p-try': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.p-try-MmQrJwLI',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\pako': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.pako-x65blvbd',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\p-locate': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.p-locate-PdLGNGJA',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\pdfkit': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.pdfkit-St9yaGFi',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\png-js': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.png-js-Y8QFYNwy',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\pngjs': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.pngjs-hSqRjD9C',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\path-exists': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.path-exists-YlYwNUlS',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\proxy-from-env': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.proxy-from-env-1hTWQxtB',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\qrcode': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.qrcode-t94vRbm5',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\qrcode': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.qrcode-UocKzpMf',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\qrcode.cmd': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.qrcode.cmd-I5iOVBv7',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\qrcode.ps1': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.qrcode.ps1-YlVAXs98',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\razorpay': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.razorpay-F6QvA7ER',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\require-directory': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.require-directory-VrjA6jtX',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\require-main-filename': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.require-main-filename-QPwd8Z5p',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\restructure': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.restructure-GUcxpp0j',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\safe-buffer': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.safe-buffer-8jvW7tHE',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\semver': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.semver-I3tp9Bwp',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\semver': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.semver-JK1uLcwY',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.semver.cmd-DfsivIQT',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.semver.ps1-nHep7cWn',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\set-blocking': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.set-blocking-hzolKY0v',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\string-width': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.string-width-iqeilnRE',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\strip-ansi': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.strip-ansi-S2IM3AOx',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\tiny-inflate': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.tiny-inflate-0eJFgQsL',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\tslib': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.tslib-8pXetNMp',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\unicode-properties': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.unicode-properties-21e4Ovl0',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\unicode-trie': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.unicode-trie-Fkcdm5nH',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\uuid': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.uuid-rbFPimu4',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\uuid': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.uuid-CLpS0V0v',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\uuid.cmd': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.uuid.cmd-TqjqGT7s',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\uuid.ps1': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.bin\\.uuid.ps1-ga3Yd7go',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\validator': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.validator-yTDIXr0H',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\which-module': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.which-module-Vz0eE7bH',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\wrap-ansi': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.wrap-ansi-f9YPLZwE',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\y18n': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.y18n-UOz5nX8W',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\yargs': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.yargs-iHgQrODn',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\yargs-parser': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\.yargs-parser-gRTYbvJK',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@swc\\helpers': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@swc\\.helpers-5B4YhVDB',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@noble\\hashes': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@noble\\.hashes-HNP7sG7u',
+100 silly reify   'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@noble\\ciphers': 'C:\\Users\\DELL\\OneDrive\\Desktop\\Event\\college event\\node_modules\\@noble\\.ciphers-XWz47MfP'
+100 silly reify }
+101 silly audit bulk request {
+101 silly audit   '@socket.io/component-emitter': [ '3.1.2' ],
+101 silly audit   '@types/cors': [ '2.8.19' ],
+101 silly audit   '@types/node': [ '25.5.0' ],
+101 silly audit   '@types/ws': [ '8.18.1' ],
+101 silly audit   accepts: [ '2.0.0', '1.3.8' ],
+101 silly audit   'aws-ssl-profiles': [ '1.1.2' ],
+101 silly audit   base64id: [ '2.0.0' ],
+101 silly audit   'body-parser': [ '2.2.2' ],
+101 silly audit   bytes: [ '3.1.2' ],
+101 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+101 silly audit   'call-bound': [ '1.0.4' ],
+101 silly audit   'content-disposition': [ '1.0.1' ],
+101 silly audit   'content-type': [ '1.0.5' ],
+101 silly audit   cookie: [ '0.7.2' ],
+101 silly audit   'cookie-signature': [ '1.2.2' ],
+101 silly audit   cors: [ '2.8.6' ],
+101 silly audit   debug: [ '4.4.3' ],
+101 silly audit   denque: [ '2.1.0' ],
+101 silly audit   depd: [ '2.0.0' ],
+101 silly audit   'dunder-proto': [ '1.0.1' ],
+101 silly audit   'ee-first': [ '1.1.1' ],
+101 silly audit   encodeurl: [ '2.0.0' ],
+101 silly audit   'engine.io': [ '6.6.6' ],
+101 silly audit   'engine.io-parser': [ '5.2.3' ],
+101 silly audit   'mime-db': [ '1.52.0', '1.54.0' ],
+101 silly audit   'mime-types': [ '2.1.35', '3.0.2' ],
+101 silly audit   negotiator: [ '0.6.3', '1.0.0' ],
+101 silly audit   'es-define-property': [ '1.0.1' ],
+101 silly audit   'es-errors': [ '1.3.0' ],
+101 silly audit   'es-object-atoms': [ '1.1.1' ],
+101 silly audit   'escape-html': [ '1.0.3' ],
+101 silly audit   etag: [ '1.8.1' ],
+101 silly audit   express: [ '5.2.1' ],
+101 silly audit   finalhandler: [ '2.1.1' ],
+101 silly audit   forwarded: [ '0.2.0' ],
+101 silly audit   fresh: [ '2.0.0' ],
+101 silly audit   'function-bind': [ '1.1.2' ],
+101 silly audit   'generate-function': [ '2.3.1' ],
+101 silly audit   'get-intrinsic': [ '1.3.0' ],
+101 silly audit   'get-proto': [ '1.0.1' ],
+101 silly audit   gopd: [ '1.2.0' ],
+101 silly audit   'has-symbols': [ '1.1.0' ],
+101 silly audit   hasown: [ '2.0.2' ],
+101 silly audit   'http-errors': [ '2.0.1' ],
+101 silly audit   'iconv-lite': [ '0.7.2' ],
+101 silly audit   inherits: [ '2.0.4' ],
+101 silly audit   'ipaddr.js': [ '1.9.1' ],
+101 silly audit   'is-promise': [ '4.0.0' ],
+101 silly audit   'is-property': [ '1.0.2' ],
+101 silly audit   long: [ '5.3.2' ],
+101 silly audit   'lru.min': [ '1.1.4' ],
+101 silly audit   'math-intrinsics': [ '1.1.0' ],
+101 silly audit   'media-typer': [ '1.1.0' ],
+101 silly audit   'merge-descriptors': [ '2.0.0' ],
+101 silly audit   ms: [ '2.1.3' ],
+101 silly audit   mysql2: [ '3.20.0' ],
+101 silly audit   'named-placeholders': [ '1.1.6' ],
+101 silly audit   'object-assign': [ '4.1.1' ],
+101 silly audit   'object-inspect': [ '1.13.4' ],
+101 silly audit   'on-finished': [ '2.4.1' ],
+101 silly audit   once: [ '1.4.0' ],
+101 silly audit   parseurl: [ '1.3.3' ],
+101 silly audit   'path-to-regexp': [ '8.4.2' ],
+101 silly audit   'proxy-addr': [ '2.0.7' ],
+101 silly audit   qs: [ '6.15.0' ],
+101 silly audit   'range-parser': [ '1.2.1' ],
+101 silly audit   'raw-body': [ '3.0.2' ],
+101 silly audit   router: [ '2.2.0' ],
+101 silly audit   'safer-buffer': [ '2.1.2' ],
+101 silly audit   send: [ '1.2.1' ],
+101 silly audit   'serve-static': [ '2.2.1' ],
+101 silly audit   setprototypeof: [ '1.2.0' ],
+101 silly audit   'side-channel': [ '1.1.0' ],
+101 silly audit   'side-channel-list': [ '1.0.0' ],
+101 silly audit   'side-channel-map': [ '1.0.1' ],
+101 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+101 silly audit   'socket.io': [ '4.8.3' ],
+101 silly audit   'socket.io-adapter': [ '2.5.6' ],
+101 silly audit   'socket.io-parser': [ '4.2.6' ],
+101 silly audit   'sql-escaper': [ '1.3.3' ],
+101 silly audit   statuses: [ '2.0.2' ],
+101 silly audit   toidentifier: [ '1.0.1' ],
+101 silly audit   'type-is': [ '2.0.1' ],
+101 silly audit   'undici-types': [ '7.18.2' ],
+101 silly audit   unpipe: [ '1.0.0' ],
+101 silly audit   vary: [ '1.1.2' ],
+101 silly audit   wrappy: [ '1.0.2' ],
+101 silly audit   ws: [ '8.18.3' ],
+101 silly audit   dotenv: [ '16.6.1' ]
+101 silly audit }
+102 http cache dotenv@https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz 0ms (cache hit)
+103 silly tarball no local data for dotenv@https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz. Extracting by manifest.
+104 http fetch GET 200 https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz 177ms (cache miss)
+105 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1385ms
+106 silly audit report {}
+107 silly REMOVE node_modules/@noble/ciphers
+108 silly REMOVE node_modules/@noble/hashes
+109 silly REMOVE node_modules/@swc/helpers
+110 silly REMOVE node_modules/yargs-parser
+111 silly REMOVE node_modules/yargs
+112 silly REMOVE node_modules/y18n
+113 silly REMOVE node_modules/wrap-ansi
+114 silly REMOVE node_modules/which-module
+115 silly REMOVE node_modules/validator
+116 silly REMOVE node_modules/uuid
+117 silly REMOVE node_modules/unicode-trie
+118 silly REMOVE node_modules/unicode-properties
+119 silly REMOVE node_modules/tslib
+120 silly REMOVE node_modules/tiny-inflate
+121 silly REMOVE node_modules/strip-ansi
+122 silly REMOVE node_modules/string-width
+123 silly REMOVE node_modules/set-blocking
+124 silly REMOVE node_modules/semver
+125 silly REMOVE node_modules/safe-buffer
+126 silly REMOVE node_modules/restructure
+127 silly REMOVE node_modules/require-main-filename
+128 silly REMOVE node_modules/require-directory
+129 silly REMOVE node_modules/razorpay
+130 silly REMOVE node_modules/qrcode
+131 silly REMOVE node_modules/proxy-from-env
+132 silly REMOVE node_modules/path-exists
+133 silly REMOVE node_modules/pngjs
+134 silly REMOVE node_modules/png-js
+135 silly REMOVE node_modules/pdfkit
+136 silly REMOVE node_modules/p-locate
+137 silly REMOVE node_modules/pako
+138 silly REMOVE node_modules/p-try
+139 silly REMOVE node_modules/p-limit
+140 silly REMOVE node_modules/nodemailer
+141 silly REMOVE node_modules/lodash.once
+142 silly REMOVE node_modules/lodash.isstring
+143 silly REMOVE node_modules/lodash.isplainobject
+144 silly REMOVE node_modules/lodash.isnumber
+145 silly REMOVE node_modules/lodash.isinteger
+146 silly REMOVE node_modules/lodash.isboolean
+147 silly REMOVE node_modules/lodash.includes
+148 silly REMOVE node_modules/lodash
+149 silly REMOVE node_modules/linebreak
+150 silly REMOVE node_modules/linebreak/node_modules/base64-js
+151 silly REMOVE node_modules/locate-path
+152 silly REMOVE node_modules/jws
+153 silly REMOVE node_modules/jwa
+154 silly REMOVE node_modules/jsonwebtoken
+155 silly REMOVE node_modules/js-md5
+156 silly REMOVE node_modules/is-fullwidth-code-point
+157 silly REMOVE node_modules/has-tostringtag
+158 silly REMOVE node_modules/form-data
+159 silly REMOVE node_modules/form-data/node_modules/mime-types
+160 silly REMOVE node_modules/form-data/node_modules/mime-db
+161 silly REMOVE node_modules/get-caller-file
+162 silly REMOVE node_modules/fontkit
+163 silly REMOVE node_modules/follow-redirects
+164 silly REMOVE node_modules/find-up
+165 silly REMOVE node_modules/express-validator
+166 silly REMOVE node_modules/fast-deep-equal
+167 silly REMOVE node_modules/es-set-tostringtag
+168 silly REMOVE node_modules/emoji-regex
+169 silly REMOVE node_modules/ecdsa-sig-formatter
+170 silly CHANGE node_modules/dotenv
+171 silly REMOVE node_modules/dijkstrajs
+172 silly REMOVE node_modules/dfa
+173 silly REMOVE node_modules/delayed-stream
+174 silly REMOVE node_modules/decamelize
+175 silly REMOVE node_modules/combined-stream
+176 silly REMOVE node_modules/color-name
+177 silly REMOVE node_modules/color-convert
+178 silly REMOVE node_modules/clone
+179 silly REMOVE node_modules/cliui
+180 silly REMOVE node_modules/camelcase
+181 silly REMOVE node_modules/buffer-equal-constant-time
+182 silly REMOVE node_modules/brotli
+183 silly REMOVE node_modules/bcryptjs
+184 silly REMOVE node_modules/base64-js
+185 silly REMOVE node_modules/axios
+186 silly REMOVE node_modules/asynckit
+187 silly REMOVE node_modules/ansi-styles
+188 silly REMOVE node_modules/ansi-regex
+189 verbose cwd C:\Users\DELL\OneDrive\Desktop\Event\college event
+190 verbose os Windows_NT 10.0.19045
+191 verbose node v24.14.0
+192 verbose npm  v11.9.0
+193 notice
+193 notice New minor version of npm available! 11.9.0 -> 11.12.1
+193 notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+193 notice To update run: npm install -g npm@11.12.1
+193 notice  { force: true, Symbol(proc-log.meta): true }
+194 verbose exit 0
+195 info ok
